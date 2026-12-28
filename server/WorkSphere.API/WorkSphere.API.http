@@ -1,6 +1,0 @@
-@WorkSphere.API_HostAddress = http://localhost:5227
-
-GET {{WorkSphere.API_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
