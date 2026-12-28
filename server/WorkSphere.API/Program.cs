@@ -1,14 +1,25 @@
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-
+// Register application services.
 builder.Services.AddControllers();
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+// Configure CORS for React frontend.
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("WorkSphereFrontend", policy =>
+    {
+        policy
+            .WithOrigins("http://localhost:5173")
+            .AllowAnyHeader()
+            .AllowAnyMethod();
+    });
+});
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
+// Configure HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
@@ -16,8 +27,22 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
+app.UseCors("WorkSphereFrontend");
+
 app.UseAuthorization();
 
 app.MapControllers();
+
+// WorkSphere health endpoint.
+app.MapGet("/api/health", () =>
+{
+    return Results.Ok(new
+    {
+        status = "healthy",
+        application = "WorkSphere API",
+        version = "1.0.0",
+        timestamp = DateTime.UtcNow
+    });
+});
 
 app.Run();
