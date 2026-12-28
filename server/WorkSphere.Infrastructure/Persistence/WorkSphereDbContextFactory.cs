@@ -18,4 +18,3 @@ public sealed class WorkSphereDbContextFactory : IDesignTimeDbContextFactory<Wor
         return new WorkSphereDbContext(options, new DesignTimeOrganizationContext());
     }
 }
-
