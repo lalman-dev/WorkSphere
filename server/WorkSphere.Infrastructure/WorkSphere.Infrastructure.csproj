@@ -3,7 +3,6 @@
     <ProjectReference Include="..\WorkSphere.Domain\WorkSphere.Domain.csproj" />
     <ProjectReference Include="..\WorkSphere.Application\WorkSphere.Application.csproj" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
-    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
     <PackageReference Include="System.IdentityModel.Tokens.Jwt" />
     <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
