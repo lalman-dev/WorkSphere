@@ -168,6 +168,10 @@ public sealed class AuthController(
         var errors = result.Errors
             .GroupBy(error => error.Code)
             .ToDictionary(group => group.Key, group => group.Select(error => error.Description).ToArray());
-        return ValidationProblem(errors);
+        return ValidationProblem(new ValidationProblemDetails(errors)
+        {
+            Status = StatusCodes.Status400BadRequest,
+            Title = "One or more validation errors occurred."
+        });
     }
 }
