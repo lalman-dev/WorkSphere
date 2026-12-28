@@ -1,0 +1,15 @@
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/bin/Debug/net10.0/WorkSphere.Application.deps.json
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/bin/Debug/net10.0/WorkSphere.Application.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/bin/Debug/net10.0/WorkSphere.Application.pdb
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/bin/Debug/net10.0/WorkSphere.Domain.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/bin/Debug/net10.0/WorkSphere.Domain.pdb
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/WorkSphere.Application.csproj.AssemblyReference.cache
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/WorkSphere.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/WorkSphere.Application.AssemblyInfoInputs.cache
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/WorkSphere.Application.AssemblyInfo.cs
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/WorkSphere.Application.csproj.CoreCompileInputs.cache
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/WorkSphe.8C72037A.Up2Date
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/WorkSphere.Application.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/refint/WorkSphere.Application.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/WorkSphere.Application.pdb
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Application/obj/Debug/net10.0/ref/WorkSphere.Application.dll

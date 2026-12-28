@@ -1,0 +1,17 @@
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/bin/Debug/net10.0/WorkSphere.Infrastructure.deps.json
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/bin/Debug/net10.0/WorkSphere.Infrastructure.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/bin/Debug/net10.0/WorkSphere.Infrastructure.pdb
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/bin/Debug/net10.0/WorkSphere.Application.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/bin/Debug/net10.0/WorkSphere.Domain.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/bin/Debug/net10.0/WorkSphere.Domain.pdb
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/bin/Debug/net10.0/WorkSphere.Application.pdb
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/WorkSphere.Infrastructure.csproj.AssemblyReference.cache
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/WorkSphere.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/WorkSphere.Infrastructure.AssemblyInfoInputs.cache
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/WorkSphere.Infrastructure.AssemblyInfo.cs
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/WorkSphere.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/WorkSphe.487C6921.Up2Date
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/WorkSphere.Infrastructure.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/refint/WorkSphere.Infrastructure.dll
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/WorkSphere.Infrastructure.pdb
+/Users/lalmanchaudhary/Developer/WorkSphere/server/WorkSphere.Infrastructure/obj/Debug/net10.0/ref/WorkSphere.Infrastructure.dll
